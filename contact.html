@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="عيادة الجلدية والتجميل – شارع ستين. استشارات جلدية، علاج حب الشباب، ليزر وعناية بالبشرة.">
+  <title>اتصل بنا – عيادة الجلدية والتجميل</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="شعار عيادة الجلدية والتجميل: قطرة داخل دائرة">
+        <span>عيادة الجلدية والتجميل</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainMenu">القائمة</button>
+      <nav aria-label="القائمة الرئيسية">
+        <ul class="nav-list" id="mainMenu">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>اتصل بنا</h1>
+        <div class="contact-grid">
+          <aside class="contact-info">
+            <h2>معلومات العيادة</h2>
+            <p><strong>العنوان:</strong> شارع ستين</p>
+            <p><strong>الهاتف:</strong> <a href="tel:07823456781">07823456781</a></p>
+            <p><strong>الدوام:</strong> السبت – الخميس، 4:00 – 9:00 مساءً</p>
+          </aside>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <h2>أرسل رسالة</h2>
+            <div class="field">
+              <label for="name">الاسم</label>
+              <input type="text" id="name" name="name" autocomplete="name">
+              <p class="error-text" id="nameError" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" autocomplete="email">
+              <p class="error-text" id="emailError" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="subject">الموضوع</label>
+              <input type="text" id="subject" name="subject">
+              <p class="error-text" id="subjectError" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="message">الرسالة</label>
+              <textarea id="message" name="message"></textarea>
+              <p class="error-text" id="messageError" aria-live="polite"></p>
+            </div>
+            <button class="btn" type="submit">إرسال الرسالة</button>
+            <p class="form-ok hidden" id="formOk" role="status">تم استلام رسالتك. سنتواصل معك قريباً.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> عيادة الجلدية والتجميل. جميع الحقوق محفوظة.</p>
+      <p>شارع ستين – هاتف: <a href="tel:07823456781">07823456781</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
